@@ -13,7 +13,7 @@ La partie est enregistrée dans le stockage du navigateur. Une copie de secours 
 
 ## Client PC (Windows)
 
-Le dossier `client/` contient un client Windows qui installe le jeu depuis ce dépôt, le met à jour, le lance dans sa propre fenêtre (Microsoft Edge), gère tes mods (packs JSON de clubs et de joueurs pour VL ou LR) et importe une sauvegarde exportée depuis le navigateur. L'import depuis le jeu reste possible.
+Le dossier `client/` contient le lanceur Windows : il installe le jeu depuis ce dépôt et le met à jour tout seul au démarrage (barre de progression), le lance dans sa propre fenêtre (Microsoft Edge, taille ou plein écran au choix), installe les patchs JSON (clubs et joueurs pour VL ou LR), les portraits et les logos (image nommée comme le joueur ou le club), importe une sauvegarde exportée depuis le navigateur et propose le Discord de la communauté. L'import depuis le jeu reste possible.
 
 - **Compiler** : lance `client/build.ps1` dans PowerShell (utilise le compilateur C# fourni avec Windows, rien à installer). Le dossier `Clutch Division Client/` et `Clutch-Division-Client.zip` sont créés à la racine.
 - **Fichiers** : `ClutchDivision.cs` (le client), `cd-boot.js` (le pont avec le jeu), `LISEZMOI.txt` (mode d'emploi fourni avec le client).

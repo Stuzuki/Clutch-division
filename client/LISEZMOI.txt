@@ -13,19 +13,21 @@ n'est pas signé numériquement).
 
 Installer sur le PC
 -------------------
-Onglet Options → « Installer Clutch Division sur ce PC » : le client est copié
+Onglet Paramètres → « Installer sur ce PC (raccourcis) » : le lanceur est copié
 dans ton dossier utilisateur et des raccourcis sont créés sur le Bureau et dans
 le menu Démarrer. Tu peux ensuite supprimer ce dossier.
 
 Ce que fait le client
 ---------------------
 - JOUER : ouvre le jeu dans sa propre fenêtre (Microsoft Edge, sans barre d'adresse).
-- Mettre à jour : télécharge la dernière version du jeu depuis GitHub.
-- Mods : ajoute tes packs de clubs et de joueurs (JSON, même format que l'import
-  dans le jeu), pour VL Manager ou LR Manager. Ils sont installés au prochain
-  lancement et servent aux nouvelles parties. L'import depuis le jeu reste possible.
+- Mises à jour : le jeu se met à jour tout seul depuis GitHub au démarrage
+  (désactivable dans Paramètres).
+- Paramètres : taille de la fenêtre de jeu, plein écran, fermeture du lanceur.
 - Sauvegardes : importe le fichier « Exporter mes données » de ton navigateur ;
   la partie est chargée au lancement suivant.
+- Communauté : Discord, et les mods : patchs JSON (clubs, joueurs) pour VL ou LR,
+  portraits et logos (nomme l'image comme le joueur ou le club). Ils sont
+  installés au prochain lancement ; l'import depuis le jeu reste possible.
 
 Où sont les fichiers
 --------------------

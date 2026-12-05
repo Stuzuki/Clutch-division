@@ -12,8 +12,24 @@
     for(var j=0;j<K.length;j++){var r=m.game==="lr"?lrImport(m.text,K[j]):K[j]==="clubs"?await importClubs(m.text):await importPlayers(m.text);if(r&&r.ok)ok=true;else if(r&&r.msg)msg=r.msg}}catch(e){msg="JSON illisible"}
    if(ok){A[m.id]=m.h;done.push(m.name)}else err.push(m.name+(msg?" ("+msg+")":""))}
   try{localStorage.setItem("clutch-division-client-mods",JSON.stringify(A))}catch(e){}
-  if(done.length)toast("Mods installés par le client : "+done.join(", ")+". Ils s'appliquent aux nouvelles parties.");
-  if(err.length)setTimeout(function(){toast("Mods non installés : "+err.join(", "),1)},done.length?7200:0);
+  // portraits et logos : l'image porte le nom du joueur ou du club (ou son sigle)
+  var IA={};try{IA=JSON.parse(localStorage.getItem("clutch-division-client-img")||"{}")||{}}catch(e){}
+  var nl=0,np=0,miss=[];
+  for(var q=0;q<(C.images||[]).length;q++){var im=C.images[q];if(IA[im.id])continue;var hit=false,k=normK(im.n);
+   if(im.k==="logo"){
+    try{var blob=await (await fetch(im.d)).blob(),rr=await importLogos([new File([blob],im.n+".png",{type:"image/png"})]);if(rr&&rr.ok)hit=true}catch(e){}
+    try{var LP=lrPack(),ch=false;(LP.clubs||[]).forEach(function(c){if(normK(c.name)===k||normK(c.tag)===k){c.logoData=im.d;ch=true}});if(ch){localStorage.setItem(LR_PACK,JSON.stringify(LP));hit=true}}catch(e){}
+    if(hit)nl++}
+   else{
+    try{var VP=getPack(),VI=Object.assign({},IMG),ch2=false;VP.players.forEach(function(p){if(normK(p.nick)===k){VI["ph:"+k]=im.d;p.photo="ph:"+k;ch2=true}});if(ch2&&storePack(VP,VI))hit=true}catch(e){}
+    try{var LP2=lrPack(),ch3=false;(LP2.players||[]).forEach(function(p){if(normK(p.nick)===k){p.photo=im.d;ch3=true}});if(ch3){localStorage.setItem(LR_PACK,JSON.stringify(LP2));hit=true}}catch(e){}
+    if(hit)np++}
+   IA[im.id]=1;if(!hit)miss.push(im.n)}
+  try{localStorage.setItem("clutch-division-client-img",JSON.stringify(IA))}catch(e){}
+  if(nl||np)done.push((np?np+" portrait"+(np>1?"s":""):"")+(np&&nl?" et ":"")+(nl?nl+" logo"+(nl>1?"s":""):""));
+  if(miss.length)err.push("aucun joueur ou club trouvé pour "+miss.slice(0,6).join(", ")+(miss.length>6?"…":"")+" (importe d'abord le patch qui les contient)");
+  if(done.length)toast("Installé par le lanceur : "+done.join(", ")+". Ça s'applique aux nouvelles parties.");
+  if(err.length)setTimeout(function(){toast("Non installé : "+err.join(" · "),1)},done.length?7200:0);
   try{if(typeof LG!=="undefined"&&LG&&typeof lrRender==="function")lrRender();else if(typeof render==="function")render()}catch(e){}
  }
  window.addEventListener("load",function(){setTimeout(run,400)});
