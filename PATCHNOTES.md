@@ -1,5 +1,31 @@
 # Clutch Division — Notes de version
 
+## V5.2.0 · Organisations multi-jeux, réseaux LR complets, mutations entre VL et RL
+
+VL Manager reçoit seulement des ajouts : l'onglet Scène RL, le bloc Rocket League et les mutations dans Organisation, et le bouton Carrières archivées sur l'écran titre. Rien d'existant n'est modifié.
+
+**Organisations multi-jeux**
+- **Organisation → Vue d'ensemble** : dans VL, les sections de l'organisation (VCT, VCL, Game Changers, Académie) puis la section Rocket League en dessous ; dans LR, l'équipe Rocket League puis les sections Valorant en dessous.
+- Les données viennent de ta vraie partie dans l'autre jeu si elle existe, sinon d'une section simulée.
+- **Lier mes équipes** : choisis toi-même quel club de l'autre jeu appartient à ton organisation. Le lien est gardé dans les deux jeux. Les noms proches (par exemple « Gentlemate » et « Gentle Mates ») sont reconnus automatiquement, et une Game Changers ou une académie classée à part est rattachée à son organisation.
+- Sans partie dans l'autre jeu, tu composes toi-même les sections simulées (VCT, VCL, Game Changers, Académie).
+- **Mutations (Organisation → Direction)** : après 2 saisons au même poste, demande à être muté vers une autre section de l'organisation, y compris dans l'autre jeu. La direction répond en 2 à 6 jours et peut accepter ou refuser selon sa confiance et ta réputation. Après un refus, 120 jours d'attente ; une mutation acceptée se confirme sous 30 jours.
+- Quand une mutation change de jeu, l'ancienne carrière est archivée (consultable via **Carrières archivées** sur l'écran titre). Si une partie existe déjà dans l'autre jeu, ton manager la rejoint et son ancien manager est archivé.
+- **Scène RL dans VL** : résultats, actualités et clubs présents dans les deux jeux, depuis ta partie LR ou une scène simulée sur le calendrier RLCS.
+
+**LR Manager · réseaux**
+- **Insultes et sanctions** : avertissements de la direction, perte possible du sponsor principal, licenciement au 3e avertissement (ou au 2e si la polémique atteint 90), historique disciplinaire, excuses publiques.
+- **Soutien des fans** : jauge qui bouge avec tes messages et tes résultats, campagnes « #Out » quand les fans sont en colère.
+- **Leaks** : saison (voiture, objectif, budget, roster, rivaux), mercato (négociations, offres, pré-contrats, joueur malheureux), fin de saison, scrims ; filtre « Leaks » dans le fil.
+- **Tryouts** : 4 à 6 jours d'essais notés, stats et potentiel révélés, salaire demandé réduit après un bon essai, risque de leak ; onglet Transferts → Tryouts.
+- **Tweets de titre** à publier avec 3 propositions (Open, Major, Worlds, Kick-Off, EWC, LCQ, Club Championship, 1v1 et 2v2), **annonces** d'arrivées et de départs, **3 Opens sur 3, Perfect Split, Perfect Year**, posts de fin de carrière et nouvel écran de retraite.
+
+**LR Manager · jeu**
+- EWC Club Championship (classement des clubs tous jeux confondus), matchs 1v1 et 2v2 regardables en 3D, bouton **+1 mois**.
+- Réputation des joueurs et des clubs, valeur marchande dynamique, prêts, négociations entre clubs IA, difficultés financières des clubs IA, rivalités, comparaison de joueurs, historique des compétitions et des saisons.
+- Nouveaux trophées 3D (`trophies/lr_*.js`).
+
+
 ## V5.1.6 · LR Manager — logos, God Mode complet, programme partenaire
 
 Le mode VL Manager n'est pas modifié.
