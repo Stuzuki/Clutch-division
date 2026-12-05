@@ -56,5 +56,16 @@ $zip = Join-Path $repo "Clutch-Division-Client.zip"
 if (Test-Path $zip) { Remove-Item $zip }
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 [System.IO.Compression.ZipFile]::CreateFromDirectory($out, $zip, [System.IO.Compression.CompressionLevel]::Optimal, $true)
+# Version légère pour GitHub (lanceur seul : il télécharge le jeu au premier démarrage)
+$lite = Join-Path $env:TEMP "cd-lanceur"
+if (Test-Path $lite) { Remove-Item -Recurse -Force $lite }
+New-Item -ItemType Directory -Force (Join-Path $lite "Clutch Division") | Out-Null
+Copy-Item $exe, (Join-Path $here "LISEZMOI.txt") (Join-Path $lite "Clutch Division")
+New-Item -ItemType Directory -Force (Join-Path $repo "telechargement") | Out-Null
+$liteZip = Join-Path $repo "telechargement\Clutch-Division-Lanceur.zip"
+if (Test-Path $liteZip) { Remove-Item $liteZip }
+[System.IO.Compression.ZipFile]::CreateFromDirectory((Join-Path $lite "Clutch Division"), $liteZip, [System.IO.Compression.CompressionLevel]::Optimal, $true)
+Remove-Item -Recurse -Force $lite
 "OK : $exe"
+"OK : $liteZip"
 "OK : $zip"

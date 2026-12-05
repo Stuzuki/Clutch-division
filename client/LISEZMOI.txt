@@ -1,11 +1,11 @@
-CLUTCH DIVISION — CLIENT PC
-===========================
+CLUTCH DIVISION — LANCEUR PC
+============================
 
 Lancer
 ------
 Double-clique sur ClutchDivision.exe.
-Au premier lancement, le jeu est installé depuis le dossier « jeu » fourni ici,
-puis le client vérifie sur GitHub s'il existe une version plus récente.
+Au premier lancement, le jeu est téléchargé depuis GitHub (environ 17 Mo, connexion
+Internet nécessaire). Ensuite, il se met à jour tout seul à chaque démarrage.
 
 Si Windows affiche « Windows a protégé votre ordinateur » : clique sur
 « Informations complémentaires » puis « Exécuter quand même » (le programme
