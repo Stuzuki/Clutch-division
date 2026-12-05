@@ -11,6 +11,14 @@ Jeu de management esport sur un FPS tactique 5v5, entièrement dans le navigateu
 
 La partie est enregistrée dans le stockage du navigateur. Une copie de secours est gardée automatiquement.
 
+## Client PC (Windows)
+
+Le dossier `client/` contient un client Windows qui installe le jeu depuis ce dépôt, le met à jour, le lance dans sa propre fenêtre (Microsoft Edge), gère tes mods (packs JSON de clubs et de joueurs pour VL ou LR) et importe une sauvegarde exportée depuis le navigateur. L'import depuis le jeu reste possible.
+
+- **Compiler** : lance `client/build.ps1` dans PowerShell (utilise le compilateur C# fourni avec Windows, rien à installer). Le dossier `Clutch Division Client/` et `Clutch-Division-Client.zip` sont créés à la racine.
+- **Fichiers** : `ClutchDivision.cs` (le client), `cd-boot.js` (le pont avec le jeu), `LISEZMOI.txt` (mode d'emploi fourni avec le client).
+- Les données du client sont dans `%LOCALAPPDATA%ClutchDivision`.
+
 ## Contenu
 
 | Fichier | Rôle |

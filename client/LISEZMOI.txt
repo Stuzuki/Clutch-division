@@ -1,0 +1,38 @@
+CLUTCH DIVISION — CLIENT PC
+===========================
+
+Lancer
+------
+Double-clique sur ClutchDivision.exe.
+Au premier lancement, le jeu est installé depuis le dossier « jeu » fourni ici,
+puis le client vérifie sur GitHub s'il existe une version plus récente.
+
+Si Windows affiche « Windows a protégé votre ordinateur » : clique sur
+« Informations complémentaires » puis « Exécuter quand même » (le programme
+n'est pas signé numériquement).
+
+Installer sur le PC
+-------------------
+Onglet Options → « Installer Clutch Division sur ce PC » : le client est copié
+dans ton dossier utilisateur et des raccourcis sont créés sur le Bureau et dans
+le menu Démarrer. Tu peux ensuite supprimer ce dossier.
+
+Ce que fait le client
+---------------------
+- JOUER : ouvre le jeu dans sa propre fenêtre (Microsoft Edge, sans barre d'adresse).
+- Mettre à jour : télécharge la dernière version du jeu depuis GitHub.
+- Mods : ajoute tes packs de clubs et de joueurs (JSON, même format que l'import
+  dans le jeu), pour VL Manager ou LR Manager. Ils sont installés au prochain
+  lancement et servent aux nouvelles parties. L'import depuis le jeu reste possible.
+- Sauvegardes : importe le fichier « Exporter mes données » de ton navigateur ;
+  la partie est chargée au lancement suivant.
+
+Où sont les fichiers
+--------------------
+%LOCALAPPDATA%\ClutchDivision
+  game\     le jeu installé
+  mods\     tes mods
+  profile\  les sauvegardes du client (profil de la fenêtre de jeu)
+  saves\    la dernière sauvegarde importée
+
+Internet est nécessaire pour les mises à jour et pour les graphismes 3D.
